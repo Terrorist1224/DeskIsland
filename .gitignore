@@ -1,6 +1,4 @@
-node_modules/
-dist/
-.tmp/
-.playwright-cli/
-coverage/
-*.log
+/.tmp/
+/data/
+/.vs/
+/dist/
